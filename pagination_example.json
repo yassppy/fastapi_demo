@@ -1,0 +1,17 @@
+[
+  {
+    "invoice_id": 1,
+    "amount": 120,
+    "description": "Mouse"
+  },
+  {
+    "invoice_id": 1,
+    "amount": 300,
+    "description": "Monitor"
+  },
+  {
+    "invoice_id": 2,
+    "amount": 50,
+    "description": "Cable HDMI"
+  }
+]
